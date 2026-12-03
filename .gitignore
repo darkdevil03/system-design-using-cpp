@@ -3,3 +3,6 @@
 
 # Compiled Windows executables
 *.exe
+
+# README header asset
+/assets/system-design-header.svg
