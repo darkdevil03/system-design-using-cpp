@@ -49,9 +49,9 @@ In CLion, open **Settings | Build, Execution, Deployment | Toolchains** and add 
 | C++ compiler | `/usr/bin/g++` |
 | Debugger | `/usr/bin/gdb` |
 | Build tool | `/usr/bin/ninja` |
-| CMake | `/home/mrdev/.local/venvs/cmake-4.2/bin/cmake` |
+| CMake | `/home/<<ubuntu_account_name>>/.local/venvs/cmake-4.2/bin/cmake` |
 
-The CMake path above matches the configured project environment. If the Ubuntu account name differs, replace `/home/mrdev` with that account's home directory.
+Replace `<<ubuntu_account_name>>` with your Ubuntu account name when using this path.
 
 Then open **Settings | Build, Execution, Deployment | CMake** and add/select a Debug profile with:
 
@@ -63,10 +63,10 @@ Reload the CMake project, select an executable target, and use CLion's Run or De
 
 ## 5. Configure and build from Ubuntu (optional)
 
-For this project at `D:\Codex\System-Design-CPP`, its WSL path is `/mnt/d/Codex/System-Design-CPP`. Adjust the `cd` path if the project is stored elsewhere:
+For this project at `X:\CPP\System-Design-CPP`, its WSL path is `/mnt/x/CPP/System-Design-CPP`. Adjust the `cd` path if the project is stored elsewhere:
 
 ```bash
-cd /mnt/d/Codex/System-Design-CPP
+cd /mnt/x/CPP/System-Design-CPP
 "$HOME/.local/venvs/cmake-4.2/bin/cmake" -S . -B cmake-build-debug -G Ninja \
   -DCMAKE_BUILD_TYPE=Debug \
   -DCMAKE_C_COMPILER=/usr/bin/gcc \
