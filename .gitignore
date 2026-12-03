@@ -1,0 +1,5 @@
+# CMake build directories
+/cmake-build-*/
+
+# Compiled Windows executables
+*.exe
