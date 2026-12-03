@@ -1,13 +1,11 @@
 <div align="center">
 
-### Featured Project: [System Design Using C++](https://github.com/darkdevil03/system-design-using-cpp)
+<a href="https://github.com/darkdevil03/system-design-using-cpp">
+  <img src="assets/system-design-header.svg" alt="System Design Using C++ — C++20 examples in OOP, SOLID, design patterns, and practical low-level system design." width="100%">
+</a>
 
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat&logo=cplusplus)
 ![CMake](https://img.shields.io/badge/CMake-4.2%2B-064F8C?style=flat&logo=cmake)
-
-**A modular C++20 codebase for exploring object-oriented programming, SOLID principles, design patterns, and low-level system design.**
-
-Independent, runnable programs make it easy to build, run, and debug examples in CLion.
 
 </div>
 
